@@ -1,7 +1,7 @@
 class Dartclaw < Formula
   desc "Security-conscious AI agent runtime"
   homepage "https://github.com/DartClaw/dartclaw"
-  version "0.29.1"
+  version "0.30.0"
   license "MIT"
 
   # The server stores its data in PostgreSQL 14+; `dartclaw init` provisions this local install. Recommended rather
@@ -12,18 +12,18 @@ class Dartclaw < Formula
   on_macos do
     depends_on arch: :arm64
     url "https://github.com/DartClaw/dartclaw/releases/download/v#{version}/dartclaw-v#{version}-macos-arm64.tar.gz"
-    sha256 "339b7234fc09e9e54bf69afaa8622e6a116353e862bf7d4a731119709d46f33b"
+    sha256 "65e7ce420f52e74ccf9bbe6e460871fc12aa652deb85bfe6b3d6c46a91badf6a"
   end
 
   on_linux do
     on_intel do
       url "https://github.com/DartClaw/dartclaw/releases/download/v#{version}/dartclaw-v#{version}-linux-x64.tar.gz"
-      sha256 "18f45d1fcf8a049caacdecdb499df74c0e00ff8c0b4f21a97d2ba2494f79a4c0"
+      sha256 "d9abf5fcf51081eee0f6061764a69b2954cfd0378b16c74aea507c2353d144ef"
     end
 
     on_arm do
       url "https://github.com/DartClaw/dartclaw/releases/download/v#{version}/dartclaw-v#{version}-linux-arm64.tar.gz"
-      sha256 "e01ae983a1cb1097e5752b3208bfdae00ff542d27670079a8ff9922eaee5c603"
+      sha256 "4117e42e8ce1f7079fbc5d4b9dfb3c0dc1aeb19ade089ac2290e34f22d73e7be"
     end
   end
 

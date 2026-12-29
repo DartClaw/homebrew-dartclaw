@@ -1,25 +1,25 @@
 class DartclawWorkflow < Formula
   desc "Workflow-only DartClaw runner (standalone, no server)"
   homepage "https://github.com/DartClaw/dartclaw"
-  version "0.31.0"
+  version "0.32.0"
   license "MIT"
 
   # Releases carry no Intel Mac archive, so Homebrew refuses an Intel Mac by name.
   on_macos do
     depends_on arch: :arm64
     url "https://github.com/DartClaw/dartclaw/releases/download/v#{version}/dartclaw-workflow-v#{version}-macos-arm64.tar.gz"
-    sha256 "7bef0269305778c41f77e420c6987c731673129f087319426a4e8fd2fd7085d5"
+    sha256 "96c122b5f815e21c4f19ff2d32485c848091b03ede0695789e699d28cb1eb176"
   end
 
   on_linux do
     on_intel do
       url "https://github.com/DartClaw/dartclaw/releases/download/v#{version}/dartclaw-workflow-v#{version}-linux-x64.tar.gz"
-      sha256 "8740fb10746b00f252cbc19dc165f6c10c5dd19309d8a084d026b52582fe193d"
+      sha256 "24dd1c97c7811c88e5b9511c38c868b7b7831e63840b033334548dc46697b041"
     end
 
     on_arm do
       url "https://github.com/DartClaw/dartclaw/releases/download/v#{version}/dartclaw-workflow-v#{version}-linux-arm64.tar.gz"
-      sha256 "faf966e61cc3b4d9fb3b690e8cbe4e25fa3b294defbd6dfc59daacfec5e80fe3"
+      sha256 "ed8c24a9b0a5b451783e61bf8031aef6c3965dc440d944db1defec3c4a2b53e8"
     end
   end
 
